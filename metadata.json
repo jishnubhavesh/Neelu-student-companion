@@ -1,0 +1,8 @@
+{
+  "name": "Neelu: Student Companion",
+  "description": "An AI-powered mentor and nurturer designed to balance academic productivity with mental wellness. Features include a dual-core dashboard for education and health, file-based learning, and personalized wellness tracking.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
